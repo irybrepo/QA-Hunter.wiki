@@ -1,6 +1,7 @@
 # Test Strategy
+<img align="right" width="280" src="https://github.com/user-attachments/assets/316248df-35b7-4d5c-b43b-f485e5e1fa3c" alt="Test Strategy Documents">
 
-Modern quality architecture protecting job seekers from missed opportunities, wasted CI minutes, and duplicate spam in QA Hunter.
+Quality architecture protecting job seekers from missed opportunities, wasted CI minutes, duplicate spam in QA Hunter.
 
 **Table of Contents**
 
