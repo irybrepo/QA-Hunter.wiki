@@ -2,7 +2,7 @@
 
 <hr>
 
-<img align="right" src="https://github.com/user-attachments/assets/118afbd2-5576-4276-afaf-71101c80a341" width="300" alt="QA Hunter Icon">
+<img align="right" src="https://github.com/user-attachments/assets/e99cc9eb-a912-406b-9e3f-0ebf0a32173d" width="300" alt="QA Hunter Documentation">
 
 # QA Hunter tool<br>Quality Guide
 
