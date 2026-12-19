@@ -3,7 +3,6 @@
 # Bug Reports
 <img align="right" width="160" src="https://github.com/user-attachments/assets/316248df-35b7-4d5c-b43b-f485e5e1fa3c" alt="Test Documents">
 Standardized defect reporting template for QA Hunter repository Issues. Every bug report is written as an actionable, self-contained specification designed for fast triage and debugging. <br><br>
-
 Reports follow a flat structure focused on four core principles: clear **What + Where + When** scoping in the summary, measurable **user or pipeline impact**, exact **module references** (`sources/`, `filters/`, `storage/`, `notifiers/`), and **hard evidence** (logs, timestamps, or Before/After visuals) to eliminate back-and-forth before fixing.
 
 
