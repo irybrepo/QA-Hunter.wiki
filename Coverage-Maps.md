@@ -4,7 +4,7 @@ Standardized architecture and test coverage diagram guide for Playwright TypeScr
 
 Diagrams follow a strict schematic layout built around four core principles: pure white canvas with sharp rectangular nodes, orthogonal connector arrows, exact repository directory alignment (`pages/`, `fixtures/`, `api/`, `tests/`), binary status badges (**Done** versus **Not ready**) to eliminate ambiguity during portfolio or release reviews.
 
-<img width="1280" height="788" alt="Test covering example" src="https://github.com/user-attachments/assets/896a983f-02c0-426b-8021-652106e0714c" />
+<img width="860" alt="Test covering example" src="https://github.com/user-attachments/assets/896a983f-02c0-426b-8021-652106e0714c" />
 
 
 ## Structure:
