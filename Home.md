@@ -70,8 +70,8 @@ Verification standards with risk boundaries and test artifacts for automated QA 
 <hr>
 
 <sub>
-  <a href="https://github.com">Repository ›</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://t.me">Telegram Channel ›</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com">Issues ›</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com">Roadmap ›</a>
+  <a href="https://github.com/irybrepo">Repository ›</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/qahunterapi">Telegram Channel ›</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/irybrepo/QA-Hunter/issues">Issues ›</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/users/irybrepo/projects/1">Roadmap ›</a>
 </sub>
