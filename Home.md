@@ -40,17 +40,17 @@ Verification standards with risk boundaries and test artifacts for automated QA 
 
 ## Test Artifacts
 
-**Test Strategy**<br/>Testing pyramid with automation scope alongside test design techniques and client environments across macOS, Android, GitHub Actions.<br/>[Explore Test Strategy ›](https://github.com)
+**Test Strategy**<br/>Testing pyramid with automation scope alongside test design techniques and client environments across macOS, Android, GitHub Actions.<br/>[Explore Test Strategy ›](https://github.com/irybrepo/QA-Hunter/wiki/Test-Strategy)
 
-**Traceability with Risks**<br/>Requirement traceability linking product pain points to automated checks alongside Probability by Impact risk matrix.<br/>[Explore Traceability with Risks ›](https://github.com)
+**Traceability with Risks**<br/>Requirement traceability linking product pain points to automated checks alongside Probability by Impact risk matrix.<br/>[Explore Traceability with Risks ›](https://github.com/irybrepo/QA-Hunter/wiki/Home/) (soon)
 
-**Test Plan**<br/>Module coverage matrix with CI execution schedules in `hunt.yml`, test data rules, release exit criteria.<br/>[Explore Test Plan ›](https://github.com)
+**Test Plan**<br/>Module coverage matrix with CI execution schedules in `hunt.yml`, test data rules, release exit criteria.<br/>[Explore Test Plan ›](https://github.com/irybrepo/QA-Hunter/wiki/Home/) (soon)
 
-**Checklists with Test Cases**<br/>Boundary value test cases for 14-day freshness rules alongside manual verification checklists for Telegram clients.<br/>[Explore Checklists with Test Cases ›](https://github.com)
+**Checklists with Test Cases**<br/>Boundary value test cases for 14-day freshness rules alongside manual verification checklists for Telegram clients.<br/>[Explore Checklists with Test Cases ›](https://github.com/irybrepo/QA-Hunter/wiki/Home/) (soon)
 
-**Bug Reports**<br/>Standardized defect examples covering parser timeouts with selector changes and deduplication edge cases.<br/>[Explore Bug Reports ›](https://github.com)
+**Bug Reports**<br/>Standardized defect examples covering parser timeouts with selector changes and deduplication edge cases.<br/>[Explore Bug Reports ›](https://github.com/irybrepo/QA-Hunter/wiki/Bug-Reports)
 
-**Release Sign-Off**<br/>Quality gate summary report showing CI pass rates, client sign-off status, Go or No-Go release decision.<br/>[Explore Release Sign-Off ›](https://github.com)
+**Coverage Maps**<br/>Standardized architecture and test coverage diagram guide for software and QA automation repositories.<br/>[Explore Coverage Maps ›](https://github.com/irybrepo/QA-Hunter/wiki/Coverage-Maps)
 
 <br>
 
