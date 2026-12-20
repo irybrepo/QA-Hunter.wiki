@@ -3,6 +3,7 @@
 # Issue Templates
 <img align="right" width="160" src="https://github.com/user-attachments/assets/316248df-35b7-4d5c-b43b-f485e5e1fa3c" alt="Test Documents">
 Standardized ticket templates for QA Hunter repository Issues. Every bug report or engineering task is written as an actionable, self-contained specification designed for fast triage, clear scoping, and predictable delivery. <br><br>
+
 Templates follow a flat structure focused on measurable **user or pipeline impact**, exact **module references** (`sources/`, `filters/`, `storage/`, `notifiers/`, `tests/`), **hard evidence** for defects, and **verifiable acceptance criteria** for tasks.
 
 <br>
