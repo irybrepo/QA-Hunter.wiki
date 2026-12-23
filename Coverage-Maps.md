@@ -36,11 +36,11 @@ Diagrams follow a strict vector-like schematic layout built around four core pri
 <summary><strong>Example (Playwright TypeScript Reference)</strong></summary>
 
 ```text
-Flat 2D vector-style technical schematic diagram on solid pure white background (#FFFFFF) with crisp geometric precision, zero drop shadows, and zero gradients.
+Flat 2D vector-style technical schematic diagram on solid pure white background (#FFFFFF) with crisp geometric precision, zero drop shadows, zero gradients, Arial fonts.
 
 TOP-LEFT HEADER BLOCK:
 - Bold dark slate sans-serif title (#1E293B): "[PROJECT_TITLE]"
-- Smaller muted gray sans-serif subtitle (#64748B) directly below: "Test coverage"
+- Smaller muted gray sans-serif subtitle (#64748B) directly below: "Test coverage of *TESTED_MODULE_NAME* "
 
 STRICT GEOMETRY & CARD STYLING:
 - Four vertical columns arranged horizontally across top, evenly spaced and top-aligned.
