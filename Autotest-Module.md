@@ -1,6 +1,6 @@
 # Autotests
 
-<img align="right" width="120" alt="Autotest Module" src="https://github.com/user-attachments/assets/d9fe1060-da59-43b3-a72c-de27f17f6b17" />
+<img align="right" width="100" alt="Autotest Module" src="https://github.com/user-attachments/assets/d9fe1060-da59-43b3-a72c-de27f17f6b17" />
 QA Hunter includes a module of automated regression tests. Its goal is to verify every core module of the project so that errors are caught early.<br>The checks run automatically on every pull request to "main". They run again after the merge into "main".
 
 The module grows step by step, filtering logic is covered first. The remaining areas are planned.
@@ -25,7 +25,7 @@ The module grows step by step, filtering logic is covered first. The remaining a
 
 ## Coverage Roadmap
 
-Status as of 23 Dec 2026: 30 tests on "main".
+Status as of 23 Dec 2026: 30 tests in PROD.
 
 <img width="860" alt="image" src="https://github.com/user-attachments/assets/094833bf-f83d-42c1-852e-1080103cc5aa" />
 
