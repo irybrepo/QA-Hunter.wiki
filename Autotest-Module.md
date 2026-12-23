@@ -1,7 +1,8 @@
 # Autotests
 
-<img align="right" width="100" alt="Autotest Module" src="https://github.com/user-attachments/assets/d9fe1060-da59-43b3-a72c-de27f17f6b17" />
-QA Hunter includes a module of automated regression tests. Its goal is to verify every core module of the project so that errors are caught early.<br>The checks run automatically on every pull request to "main". They run again after the merge into "main".
+<img align="right" width="85" alt="Autotest Module" src="https://github.com/user-attachments/assets/d9fe1060-da59-43b3-a72c-de27f17f6b17" />
+
+QA Hunter includes a module of **automated regression tests**. Its goal is to verify every core module of the project so that errors are caught early.<br>The checks run automatically on every pull request to "main". They run again after the merge into "main".
 
 The module grows step by step, filtering logic is covered first. The remaining areas are planned.
 
@@ -12,7 +13,7 @@ The module grows step by step, filtering logic is covered first. The remaining a
 - [How to Run ›](#how-to-run)
 - [Rules for New Tests ›](#rules-for-new-tests)
 
-## Purpose
+## Goal
 
 > **Regression Protection**<br>
 > Catch unintended changes in project behavior before they reach subscribers.
