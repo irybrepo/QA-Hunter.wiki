@@ -2,15 +2,18 @@
 
 # Issue Templates
 <img align="right" width="160" src="https://github.com/user-attachments/assets/316248df-35b7-4d5c-b43b-f485e5e1fa3c" alt="Test Documents">
-Standardized ticket templates for QA Hunter repository Issues. Every bug report or engineering task is written as an actionable, self-contained specification designed for fast triage, clear scoping, and predictable delivery. <br><br>
+Standardized ticket templates for QA Hunter repository Issues. Every bug report or engineering task is written as an actionable, self-contained specification designed for fast triage, clear scoping, predictable delivery. <br><br>
 
-Templates follow a flat structure focused on measurable **user or pipeline impact**, exact **module references** (`sources/`, `filters/`, `storage/`, `notifiers/`, `tests/`), **hard evidence** for defects, **verifiable acceptance criteria** for tasks.
+QA Hunter project uses **complexity estimation from 1 to 10**, based on volume of the task [Estimation Process >](https://github.com/irybrepo/QA-Hunter/wiki/ESTIMATION-PROCESS).<br>
+**QA checklists** show the whole team what is checked and how, in a quick and clear way.<br>
+Every ticket also follows the [Definition of Ready / Done >](https://github.com/irybrepo/QA-Hunter/wiki/DEFINITION-OF-READY---DONE).
 
 <br>
 
 ## Bug Report Template
-<br><br>
-**Summary:** [ENV PROD/PR][Module] What happens + Where + When (under what condition)
+<br>
+
+**Summary:** [PROD][%Module%] What happens + Where + When (under what condition)
 
 **Impact:** How this affects end users, data quality, or business metrics.
 
@@ -27,7 +30,7 @@ Templates follow a flat structure focused on measurable **user or pipeline impac
 2. Where to inspect logs, payload, or UI output;
 3. Final verification step.
 
-[Attach Before/After screenshot or log snippet here]
+[Attach screenshot or log snippet here]
 
 **AR:** What actually happens (with specific IDs/values).<br>
 **ER:** What should happen according to requirements.
@@ -39,15 +42,24 @@ Templates follow a flat structure focused on measurable **user or pipeline impac
 
 **Notes:** Additional context, suspected module, API parameter, logic flaw to speed up debugging.
 
----
+**Estimation:** 1–10
+
 **Severity:** Low / Medium / High / Critical<br>
-**Priority:** Low / Medium / High
+**Priority:** Low / Medium / High<br>
+
+---
+
+**QA Checklist:**
+- [ ] What is checked: how it is checked → expected result;
+- [ ] Negative case: input or condition → expected result;
+- [ ] Regression: related feature → still works.
 
 <br>
 
 ## Task and Improvement Template
-<br><br>
-**Title:** [Area] Actionable summary of task or improvement
+<br>
+
+**Title:** [TASK][%Module%] Actionable summary of task or improvement
 
 **Context:**
 Short explanation of current gap, technical debt, or business value behind this task.
@@ -66,23 +78,23 @@ Short explanation of current gap, technical debt, or business value behind this 
 2. Second verifiable condition with expected command or output;
 3. Confirmation that existing core pipeline remains unaffected.
 
+**Priority:** Low / Medium / High<br>
+
+**Estimation:** 1–10
+
 ---
-**Priority:** Low / Medium / High
+
+**QA Checklist:**
+- [ ] What is checked: how it is checked → expected result;
+- [ ] Negative case: input or condition → expected result;
+- [ ] Regression: related feature → still works.
 
 <br><br>
 
-# DEFINITION OF READY / DONE
+# DEFINITION OF READY
 <img align="right" width="270" alt="Info" src="https://github.com/user-attachments/assets/d7557e93-9bcf-450c-8162-8464c76d9d49" />**QA Hunter** project issues/topics may use terms such as # **Definition of Ready (DoR)** and **Definition of Done (DoD)**<br>
 <br>`Idea → Ready ✅ → In progress → Done ✅`<br>
 **Question: can we start?**
-
-
-
-**Contents**
-- [The idea](#the-idea)
-- [Definition of Ready](#definition-of-ready)
-- [Definition of Done](#definition-of-done)
-
 
 ## Definition of Ready
 
@@ -103,20 +115,3 @@ For a bug, also add:
 - [ ] **Expected and actual result.**
 
 ❌ One box is empty? Dont start! Fill it first.
-
-## Definition of Done
-
-**Question: can we finish?**
-
-- [ ] **It works.** All acceptance criteria are met.
-- [ ] **Reviewed.** Code and documents were checked (static testing).
-- [ ] **Tested.** All planned tests were run.
-- [ ] **Covered.** New or changed logic has tests.
-- [ ] **Regression.** Automated regression tests and GitHub Actions checks pass.
-- [ ] **Defects reported.** Every found bug has an Issue.
-- [ ] **No serious bugs.** No open critical or high bugs from this task.
-- [ ] **No secrets.** No tokens or passwords in the code.
-- [ ] **Documented.** README or Wiki is updated, if behavior changed.
-- [ ] **Delivered.** The code is merged into `main` and the Issue is closed.
-
-❌ One box is empty? The task is NOT done.
