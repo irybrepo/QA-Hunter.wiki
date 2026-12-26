@@ -4,11 +4,11 @@
 
 QA Hunter includes a module of **automated regression tests**. Its goal is to verify every core module of the project so that errors are caught early.<br>The checks run automatically on every pull request to "main". They run again after the merge into "main".
 
-The module grows step by step, filtering logic is covered first. The remaining areas are planned.
+The module grows step by step. Filters, storage, Telegram delivery, three parsers and the dry run pipeline are covered. The remaining parsers are planned.
 
 **Table of Contents**
 
-- [Purpose ›](#purpose)
+- [Goal ›](#goal)
 - [Coverage Roadmap ›](#coverage-roadmap)
 - [How to Run ›](#how-to-run)
 - [Rules for New Tests ›](#rules-for-new-tests)
@@ -26,23 +26,23 @@ The module grows step by step, filtering logic is covered first. The remaining a
 
 ## Coverage Roadmap
 
-Status as of 23 Dec 2026: 30 tests in PROD.
+Status as of 26 Dec 2026: 139 tests in PROD.
 
-<img width="860" alt="image" src="https://github.com/user-attachments/assets/094833bf-f83d-42c1-852e-1080103cc5aa" />
-
-
-| Area | Module | What is verified | Status |
-| :--- | :--- | :--- | :--- |
-| Deduplication | "filters/deduplicate.py" | Duplicates by title with company regardless of letter case | Done |
-| Role matching | "filters/qa_filter.py" | QA titles pass while developer or automation titles are rejected | Done |
-| Freshness | "filters/qa_filter.py" | 14-day boundary for job age | Done |
-| Location | "filters/qa_filter.py" | Remote rules with office restrictions | Done |
-| RemoteOK parser | "sources/remoteok.py" | Data normalization with HTTP error handling | Done |
-| Sent jobs history | "storage/history.py" | Saved history prevents repeated alerts | Planned |
-| Telegram delivery | "notifiers/telegram.py" | Messages are delivered without repeats | Planned |
-| Source health | "storage/health.py" | Admin alerts appear when a source breaks | Planned |
-| Other 17 parsers | "sources/" | Vacancies are parsed from saved responses | Planned |
-| Full pipeline | "main.py" | Modules work together in a dry run | Planned |
+| Area | Module | What is verified | Tests | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| Deduplication | "filters/deduplicate.py" | Duplicates by title with company regardless of letter case | [test_deduplicate.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/filters/test_deduplicate.py) | Done |
+| Role matching | "filters/qa_filter.py" | QA titles pass while developer, automation and hardware titles are rejected | [test_qa_filter.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/filters/test_qa_filter.py) | Done |
+| Freshness and dates | "filters/qa_filter.py" | 14-day boundary and supported date formats | [test_qa_filter.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/filters/test_qa_filter.py) | Done |
+| Location | "filters/qa_filter.py" | Remote rules, office restrictions and blocked locations | [test_qa_filter.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/filters/test_qa_filter.py) | Done |
+| Priority | "filters/qa_filter.py" | Priority flag and result order | [test_qa_filter.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/filters/test_qa_filter.py) | Done |
+| Sent jobs history | "storage/history.py" | Retention period, old data format and corrupted file | [test_history.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/storage/test_history.py) | Done |
+| Telegram delivery | "notifiers/telegram.py" | No repeated messages, API errors and health alerts | [test_telegram.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/notifiers/test_telegram.py) | Done |
+| Source health | "storage/health.py" | Admin alert conditions and cooldown | [test_health.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/storage/test_health.py) | Done |
+| RemoteOK parser | "sources/remoteok.py" | Data normalization with HTTP error handling | [test_remoteok.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/sources/test_remoteok.py) | Done |
+| Djinni parser | "sources/djinni.py" | RSS parsing, HTTP errors and malformed XML | [test_djinni.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/sources/test_djinni.py) | Done |
+| DOU parser | "sources/dou.py" | HTML parsing, HTTP errors and Ukrainian dates | [test_dou.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/sources/test_dou.py) | Done |
+| Other 15 parsers | "sources/" | Vacancies are parsed from saved responses | - | Planned |
+| Full pipeline | "main.py" | Dry run with all 18 sources mocked, including a failing source | [test_pipeline.py ›](https://github.com/irybrepo/QA-Hunter/blob/main/tests/test_pipeline.py) | Done |
 
 ## How to Run
 
